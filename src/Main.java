@@ -285,7 +285,7 @@ void main() {
                      Statement stmt = conn.createStatement()) {
                     System.out.println("Připojení k databázi bylo úspěšné!");
 
-                    String alterTableSQL = "ALTER TABLE auta ALTER COLUMN rok_vyroby VARCHAR(4)";
+                    String alterTableSQL = "ALTER TABLE auta MODIFY rok_vyroby VARCHAR(4)";
                     stmt.executeUpdate(alterTableSQL);
                     System.out.println("V tabulce 'auta' byl upraven sloupec 'rok_vyroby'.");
                 } catch (SQLException e) {
